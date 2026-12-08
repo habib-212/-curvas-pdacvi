@@ -1,0 +1,54 @@
+[
+  {
+    "classic_dsc": 0.0237,
+    "thresh_dsc": 0.2719,
+    "multi_rater_ece": 0.499,
+    "volume_crps": 1321.8858,
+    "vi_porta": 94.9587,
+    "vi_smv": 109.9304,
+    "vi_aorta": 226.6815,
+    "vi_celiac_trunk": 0.0,
+    "vi_sma": 0.0,
+    "vi_mean_vi_wasserstein": 86.3141,
+    "case_id": "case_001"
+  },
+  {
+    "classic_dsc": 0.024,
+    "thresh_dsc": 0.2626,
+    "multi_rater_ece": 0.49912,
+    "volume_crps": 1322.1717,
+    "vi_porta": 94.5439,
+    "vi_smv": 123.1948,
+    "vi_aorta": 192.8436,
+    "vi_celiac_trunk": 0.0,
+    "vi_sma": 0.0,
+    "vi_mean_vi_wasserstein": 82.1165,
+    "case_id": "case_002"
+  },
+  {
+    "classic_dsc": 0.0239,
+    "thresh_dsc": 0.2739,
+    "multi_rater_ece": 0.49894,
+    "volume_crps": 1322.2706,
+    "vi_porta": 71.7735,
+    "vi_smv": 58.8207,
+    "vi_aorta": 183.8238,
+    "vi_celiac_trunk": 0.0,
+    "vi_sma": 0.0,
+    "vi_mean_vi_wasserstein": 62.8836,
+    "case_id": "case_003"
+  },
+  {
+    "classic_dsc": 0.023,
+    "thresh_dsc": 0.2723,
+    "multi_rater_ece": 0.49925,
+    "volume_crps": 1321.9353,
+    "vi_porta": 104.4832,
+    "vi_smv": 95.4117,
+    "vi_aorta": 245.937,
+    "vi_celiac_trunk": 32.4,
+    "vi_sma": 4.5,
+    "vi_mean_vi_wasserstein": 96.5464,
+    "case_id": "case_004"
+  }
+]

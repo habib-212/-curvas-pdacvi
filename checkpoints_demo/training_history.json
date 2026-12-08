@@ -1,0 +1,36 @@
+{
+  "duration_s": 21.38,
+  "device": "cuda",
+  "best_composite_score": -0.1519,
+  "checkpoint_dir": "checkpoints_demo",
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 10.2142,
+      "val_classic_dsc": 0.0161,
+      "val_thresh_dsc": 0.1534,
+      "val_ece": 0.54182
+    },
+    {
+      "epoch": 2,
+      "train_loss": 9.2857,
+      "val_classic_dsc": 0.0197,
+      "val_thresh_dsc": 0.1644,
+      "val_ece": 0.51641
+    },
+    {
+      "epoch": 3,
+      "train_loss": 8.7234,
+      "val_classic_dsc": 0.0223,
+      "val_thresh_dsc": 0.1733,
+      "val_ece": 0.50693
+    },
+    {
+      "epoch": 4,
+      "train_loss": 8.5361,
+      "val_classic_dsc": 0.023,
+      "val_thresh_dsc": 0.1774,
+      "val_ece": 0.50433
+    }
+  ]
+}
